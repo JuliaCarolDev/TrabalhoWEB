@@ -1,4 +1,5 @@
 # Crônicas do IFSP — Visual Novel (esqueleto)
+Júlia Carolina, Sophia Eloise e Victor Barbosa.
 
 ## Como rodar
     python server.py
